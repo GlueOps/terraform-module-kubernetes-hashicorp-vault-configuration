@@ -92,14 +92,17 @@ bao token revoke -mode=path auth/jwt
 
 ## Requirements
 
-No requirements.
+| Name | Version |
+|------|---------|
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | 6.53.0 |
+| <a name="requirement_vault"></a> [vault](#requirement\_vault) | 3.24.0 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | n/a |
-| <a name="provider_vault"></a> [vault](#provider\_vault) | n/a |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | 6.53.0 |
+| <a name="provider_vault"></a> [vault](#provider\_vault) | 3.24.0 |
 
 ## Modules
 
@@ -109,23 +112,23 @@ No modules.
 
 | Name | Type |
 |------|------|
-| [vault_auth_backend.kubernetes](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/auth_backend) | resource |
-| [vault_jwt_auth_backend.cli](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/jwt_auth_backend) | resource |
-| [vault_jwt_auth_backend.default](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/jwt_auth_backend) | resource |
-| [vault_jwt_auth_backend_role.cli](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/jwt_auth_backend_role) | resource |
-| [vault_jwt_auth_backend_role.default](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/jwt_auth_backend_role) | resource |
-| [vault_kubernetes_auth_backend_config.config](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/kubernetes_auth_backend_config) | resource |
-| [vault_kubernetes_auth_backend_role.env_roles](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/kubernetes_auth_backend_role) | resource |
-| [vault_kubernetes_auth_backend_role.vault_backup](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/kubernetes_auth_backend_role) | resource |
-| [vault_mount.secrets_kvv2](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/mount) | resource |
-| [vault_policy.admin](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/policy) | resource |
-| [vault_policy.editor](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/policy) | resource |
-| [vault_policy.reader](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/policy) | resource |
-| [vault_policy.super_admin](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/policy) | resource |
-| [vault_policy.updater](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/policy) | resource |
-| [vault_policy.vault_backup](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/policy) | resource |
-| [vault_token_auth_backend_role.service_account](https://registry.terraform.io/providers/hashicorp/vault/latest/docs/resources/token_auth_backend_role) | resource |
-| [aws_s3_object.vault_access](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/s3_object) | data source |
+| [vault_auth_backend.kubernetes](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/auth_backend) | resource |
+| [vault_jwt_auth_backend.cli](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/jwt_auth_backend) | resource |
+| [vault_jwt_auth_backend.default](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/jwt_auth_backend) | resource |
+| [vault_jwt_auth_backend_role.cli](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/jwt_auth_backend_role) | resource |
+| [vault_jwt_auth_backend_role.default](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/jwt_auth_backend_role) | resource |
+| [vault_kubernetes_auth_backend_config.config](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/kubernetes_auth_backend_config) | resource |
+| [vault_kubernetes_auth_backend_role.env_roles](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/kubernetes_auth_backend_role) | resource |
+| [vault_kubernetes_auth_backend_role.vault_backup](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/kubernetes_auth_backend_role) | resource |
+| [vault_mount.secrets_kvv2](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/mount) | resource |
+| [vault_policy.admin](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/policy) | resource |
+| [vault_policy.editor](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/policy) | resource |
+| [vault_policy.reader](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/policy) | resource |
+| [vault_policy.super_admin](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/policy) | resource |
+| [vault_policy.updater](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/policy) | resource |
+| [vault_policy.vault_backup](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/policy) | resource |
+| [vault_token_auth_backend_role.service_account](https://registry.terraform.io/providers/hashicorp/vault/3.24.0/docs/resources/token_auth_backend_role) | resource |
+| [aws_s3_object.vault_access](https://registry.terraform.io/providers/hashicorp/aws/6.53.0/docs/data-sources/s3_object) | data source |
 
 ## Inputs
 
