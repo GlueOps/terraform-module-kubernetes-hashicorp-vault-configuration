@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.15.3](https://github.com/GlueOps/terraform-module-kubernetes-hashicorp-vault-configuration/compare/v0.15.2...v0.15.3) (2026-12-10)
+
+
+### Bug Fixes
+
+* pin provider versions to the versions captains use today ([#77](https://github.com/GlueOps/terraform-module-kubernetes-hashicorp-vault-configuration/issues/77)) ([1ff9d6a](https://github.com/GlueOps/terraform-module-kubernetes-hashicorp-vault-configuration/commit/1ff9d6a3a3ae9306fc8ecf776d25834ad10eb1ec))
+
 ## [0.15.2](https://github.com/GlueOps/terraform-module-kubernetes-hashicorp-vault-configuration/compare/v0.15.1...v0.15.2) (2026-09-05)
 
 
